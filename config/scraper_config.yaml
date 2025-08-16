@@ -1,0 +1,17 @@
+categories:
+  Tiles: "https://www.leroymerlin.fr/produits/revetement-sol-et-mur/carrelage/"
+  Sinks: "https://www.leroymerlin.fr/produits/cuisine/eviers-et-robinets/evier-de-cuisine/"
+  Toilets: "https://www.leroymerlin.fr/produits/salle-de-bains/wc-toilettes/"
+  Paint: "https://www.leroymerlin.fr/produits/peinture-droguerie-et-revetement-mural/peinture/"
+  Vanities: "https://www.leroymerlin.fr/produits/salle-de-bains/meubles-de-salle-de-bains/meubles-lavabos-vasques/"
+  Showers: "https://www.leroymerlin.fr/produits/salle-de-bains/douche/"
+
+selectors:
+  card: ".lmfr-product-card"
+  name: ".lmfr-product-card__title"
+  price: ".price__amount"
+  brand: ".lmfr-product-card__brand"
+  unit: ".lmfr-product-card__price-unit"
+  image: ".lmfr-product-card__image img"
+  link: ".lmfr-product-card__link"
+  next_page: "a[rel='next']"

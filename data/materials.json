@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Carrelage sol intérieur effet bois chêne clair",
+    "category": "Tiles",
+    "price": "19,90 € / m²",
+    "brand": "Artens",
+    "url": "https://www.leroymerlin.fr/produits/revetement-sol-et-mur/carrelage/bois-chene-clair-123.html",
+    "unit": "1.2 m² / pack",
+    "image": "https://www.leroymerlin.fr/product-image1.jpg",
+    "rating": "4.6",
+    "availability": "In stock",
+    "scraped_at": "2025-08-16T12:35:00Z"
+  },
+  {
+    "name": "Évier inox 1 bac + égouttoir",
+    "category": "Sinks",
+    "price": "79,00 €",
+    "brand": "Sensea",
+    "url": "https://www.leroymerlin.fr/produits/cuisine/eviers-et-robinets/evier-inox-456.html",
+    "unit": "1 unit",
+    "image": "https://www.leroymerlin.fr/product-image2.jpg",
+    "rating": "4.1",
+    "availability": "Out of stock",
+    "scraped_at": "2025-08-16T12:35:00Z"
+  },
+  {
+    "name": "Pack WC suspendu Rimless",
+    "category": "Toilets",
+    "price": "189,00 €",
+    "brand": "Grohe",
+    "url": "https://www.leroymerlin.fr/produits/salle-de-bains/wc-toilettes/wc-rimless-789.html",
+    "unit": "1 unit",
+    "image": "https://www.leroymerlin.fr/product-image3.jpg",
+    "rating": "4.3",
+    "availability": "In stock",
+    "scraped_at": "2025-08-16T12:35:00Z"
+  },
+  {
+    "name": "Peinture murale blanche mate 10L",
+    "category": "Paint",
+    "price": "45,50 €",
+    "brand": "Luxens",
+    "url": "https://www.leroymerlin.fr/produits/peinture/peinture-blanche-101112.html",
+    "unit": "10 L",
+    "image": "https://www.leroymerlin.fr/product-image4.jpg",
+    "rating": "4.0",
+    "availability": "In stock",
+    "scraped_at": "2025-08-16T12:35:00Z"
+  },
+  {
+    "name": "Meuble vasque suspendu 80 cm bois clair",
+    "category": "Vanities",
+    "price": "249,00 €",
+    "brand": "Delinia ID",
+    "url": "https://www.leroymerlin.fr/produits/salle-de-bains/meubles-de-salle-de-bains/vanity-131415.html",
+    "unit": "80 cm",
+    "image": "https://www.leroymerlin.fr/product-image5.jpg",
+    "rating": "4.7",
+    "availability": "Limited stock",
+    "scraped_at": "2025-08-16T12:35:00Z"
+  },
+  {
+    "name": "Cabine de douche carrée 90x90 cm",
+    "category": "Showers",
+    "price": "399,00 €",
+    "brand": "Sensea",
+    "url": "https://www.leroymerlin.fr/produits/salle-de-bains/douche/cabine-161718.html",
+    "unit": "90x90 cm",
+    "image": "https://www.leroymerlin.fr/product-image6.jpg",
+    "rating": "4.4",
+    "availability": "In stock",
+    "scraped_at": "2025-08-16T12:35:00Z"
+  }
+]
